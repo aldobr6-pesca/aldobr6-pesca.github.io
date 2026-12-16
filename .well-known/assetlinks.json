@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.pescapro.app",
+        "sha256_cert_fingerprints": ["0D:4A:13:C7:8B:59:7F:50:47:4C:11:D9:8D:16:61:4A:95:03:E0:76:F6:50:C4:22:3B:72:D0:D1:E7:EA:FD:D8"]
+      }
+    }]
